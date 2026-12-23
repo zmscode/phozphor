@@ -1,0 +1,9 @@
+#!/bin/sh
+# Formatting, guardian's rules and the tests, before each commit.
+# Turn on once per clone: git config core.hooksPath tools/hooks
+# Fix what it reports; never skip it with `git commit --no-verify`.
+set -e
+cd "$(git rev-parse --show-toplevel)"
+guardian format
+guardian lint --changed
+zig build unit

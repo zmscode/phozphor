@@ -1,0 +1,9 @@
+# guardian reads this file to know that this repository follows its rules, which are in AGENTS.md.
+languages = ["zig"]
+
+# `zig build test` also checks formatting and builds the example, which no mutant changes.
+[mutate]
+test = ["zig", "build", "unit"]
+
+[fuzz]
+test = ["zig", "build", "fuzz"]

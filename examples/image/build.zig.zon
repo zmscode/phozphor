@@ -1,0 +1,10 @@
+.{
+    .name = .image,
+    .version = "0.0.0",
+    .fingerprint = 0xc53d045fe3c0b02b,
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{
+        .phozphor = .{ .path = "../.." },
+    },
+    .paths = .{ "build.zig", "build.zig.zon", "canvas.zig", "main.zig" },
+}

@@ -1,0 +1,15 @@
+.{
+    .name = .phozphor,
+    .version = "0.1.0",
+    .fingerprint = 0x4a7e54e67eec41b8,
+    .minimum_zig_version = "0.17.1",
+    // Without what makes and tests the icons: `source`, `tools`, `tests` and `examples`.
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "README.md",
+        "SKILL.md",
+        "THIRD_PARTY.md",
+        "src",
+    },
+}
