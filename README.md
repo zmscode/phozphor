@@ -147,4 +147,4 @@ zig build test
 
 ## Licence
 
-Phosphor Icons are © 2023 Phosphor Icons, under the [MIT licence](src/icons/LICENSE). See [THIRD_PARTY.md](THIRD_PARTY.md).
+phozphor is under the [MIT licence](LICENSE). The icons are © 2023 Phosphor Icons, under [their own MIT licence](src/icons/LICENSE), whose notice must be kept too. See [THIRD_PARTY.md](THIRD_PARTY.md).
